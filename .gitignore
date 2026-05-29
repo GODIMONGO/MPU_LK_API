@@ -1,0 +1,33 @@
+# Бинарники и сборки
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/bin/
+/dist/
+
+# Тестовые артефакты
+*.test
+*.out
+coverage.*
+/coverage/
+
+# Зависимости вендора
+/vendor/
+
+# Локальные секреты и артефакты исследования API (НЕ коммитить — содержат PII)
+*.local
+.env
+login.json
+token.txt
+tok.txt
+jwt.txt
+/scratch/
+/assets/
+
+# IDE / ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
